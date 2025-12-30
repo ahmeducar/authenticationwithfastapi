@@ -1,0 +1,142 @@
+.auth-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 0;
+  background: linear-gradient(135deg, #eef2f3 0%, #d9e4f5 100%);
+}
+
+.auth-card {
+  background: white;
+  width: 100%;
+  max-width: 650px;     
+  padding: 64px 56px;
+  border-radius: 0;   
+  box-shadow: none;  
+}
+
+@media (min-width: 900px) {
+  .auth-card {
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+    padding: 70px 60px;
+  }
+}
+
+.auth-card h2 {
+  text-align: center;
+  font-size: 36px;
+  font-weight: 700;
+  color: #111;
+  margin-bottom: 40px;
+}
+
+.form-group {
+  margin-bottom: 26px;
+}
+
+.form-group label {
+  font-size: 16px;
+  font-weight: 600;
+  color: #444;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 18px;
+  border: 1px solid #cdd3dd;
+  border-radius: 10px;
+  font-size: 17px;
+  background: #fafafa;
+  transition: 0.2s;
+}
+
+.form-group input:focus {
+  border-color: #0077ff;
+  background: white;
+  box-shadow: 0 0 0 4px rgba(0,119,255,0.12);
+}
+
+.password-input-wrapper {
+  position: relative;
+  width: 100%;
+}
+
+.password-input-wrapper input {
+  padding-right: 50px;
+}
+
+.password-toggle {
+  position: absolute;
+  right: 18px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  color: #666;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: color 0.2s;
+  user-select: none;
+}
+
+.password-toggle:hover {
+  color: #0077ff;
+}
+
+.password-toggle:focus {
+  outline: 2px solid #0077ff;
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+.submit-button {
+  width: 100%;
+  padding: 20px;
+  font-size: 18px;
+  font-weight: 700;
+  border-radius: 12px;
+  background: #0077ff;
+  color: white;
+  border: none;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.submit-button:hover:not(:disabled) {
+  background: #005fcc;
+  transform: translateY(-2px);
+}
+
+.auth-link {
+  text-align: center;
+  margin-top: 28px;
+  font-size: 16px;
+  color: #666;
+}
+
+.auth-link a {
+  font-weight: 700;
+  color: #0077ff;
+}
+
+@media (max-width: 600px) {
+  .auth-card {
+    max-width: 100%;
+    padding: 48px 32px;
+    border-radius: 0;
+    box-shadow: none;
+  }
+
+  .auth-card h2 {
+    font-size: 28px;
+  }
+
+  .submit-button {
+    padding: 18px;
+    font-size: 17px;
+  }
+}

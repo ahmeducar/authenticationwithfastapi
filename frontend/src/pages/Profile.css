@@ -1,0 +1,89 @@
+.profile-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #eef2f3 0%, #d9e4f5 100%);
+  padding: 0;
+}
+
+.profile-card {
+  background: white;
+  width: 100%;
+  max-width: 650px;
+  padding: 64px 56px;
+  border-radius: 18px;
+  box-shadow: 0 12px 28px rgba(0,0,0,0.12);
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity:0; transform: translateY(8px); }
+  to { opacity:1; transform: translateY(0); }
+}
+
+.profile-card h2 {
+  font-size: 36px;
+  text-align: center;
+  font-weight: 700;
+  margin-bottom: 42px;
+  color: #1a1a1a;
+}
+
+.profile-info {
+  margin-bottom: 42px;
+}
+
+.info-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 18px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.info-label {
+  font-size: 17px;
+  color: #444;
+  font-weight: 600;
+}
+
+.info-value {
+  font-size: 17px;
+  font-weight: 500;
+  color: #222;
+}
+
+.logout-button {
+  width: 100%;
+  padding: 18px;
+  background: #d62828;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 18px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.logout-button:hover {
+  background: #b61f1f;
+  transform: translateY(-1px);
+}
+
+@media (max-width: 600px) {
+  .profile-card {
+    padding: 44px 32px;
+    border-radius: 0;
+    box-shadow: none;
+  }
+
+  .profile-card h2 {
+    font-size: 28px;
+  }
+
+  .logout-button {
+    padding: 16px;
+    font-size: 17px;
+  }
+}
